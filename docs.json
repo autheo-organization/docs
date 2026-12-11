@@ -48,6 +48,118 @@
         ]
       },
       {
+        "group": "DevHub",
+        "icon": "code",
+        "pages": [
+          "platform/welcome",
+          "platform/orientation",
+          "platform/build",
+          {
+            "group": "How-to guides",
+            "expanded": false,
+            "pages": [
+              "how-to/overview",
+              "how-to/create-an-api-key",
+              "how-to/deploy-a-project",
+              "how-to/connect-a-custom-domain",
+              "how-to/read-the-constellation"
+            ]
+          },
+          {
+            "group": "DevHub reference",
+            "expanded": false,
+            "pages": [
+              "devhub/overview",
+              "devhub/api",
+              "components/devhub"
+            ]
+          },
+          {
+            "group": "MCP server",
+            "expanded": false,
+            "pages": [
+              "mcp/overview",
+              "mcp/tools"
+            ]
+          },
+          {
+            "group": "Agents",
+            "expanded": false,
+            "pages": [
+              "concepts/aos-stack",
+              "concepts/agent-trust",
+              "components/freddie"
+            ]
+          },
+          "troubleshooting/overview"
+        ]
+      },
+      {
+        "group": "Platform",
+        "icon": "layer-group",
+        "pages": [
+          "platform/map",
+          "platform/stack",
+          "platform/journeys",
+          "platform/roadmap",
+          {
+            "group": "App ecosystem",
+            "expanded": false,
+            "pages": [
+              "platform/app-ecosystem",
+              "guides/application-lifecycle"
+            ]
+          },
+          {
+            "group": "Mesh and marketplace",
+            "expanded": false,
+            "pages": [
+              "platform/l0-mesh",
+              "components/mesh",
+              "components/connectivity",
+              "platform/compute-marketplace",
+              "components/marketplace",
+              "platform/developer-usage",
+              "guides/provider-design"
+            ]
+          },
+          {
+            "group": "THEO and Layer 1",
+            "expanded": false,
+            "pages": [
+              "platform/theo-economy",
+              "concepts/theo",
+              "platform/l1-networks",
+              "concepts/architecture",
+              "reference/networks",
+              "guides/integration",
+              "guides/node-operator"
+            ]
+          },
+          {
+            "group": "Concepts",
+            "expanded": false,
+            "pages": [
+              "concepts/ecosystem",
+              "concepts/data-flows",
+              "concepts/security"
+            ]
+          },
+          {
+            "group": "Platform reference",
+            "expanded": false,
+            "pages": [
+              "reference/api",
+              "reference/status",
+              "reference/live-status",
+              "reference/sources",
+              "reference/platform-glossary",
+              "reference/platform-faq"
+            ]
+          }
+        ]
+      },
+      {
         "group": "Web Apps",
         "pages": [
           "web-apps/overview",
