@@ -1,0 +1,52 @@
+---
+sidebarTitle: "Overview"
+title: "Autheo platform documentation"
+description: "Autheo is a settlement chain plus a developer cloud, with designs for peer connectivity, distributed compute, a capacity marketplace and agent-assisted operations."
+---
+These docs explain each part, how the parts exchange intent and evidence, and which claims have implementation support.
+
+<Warning>
+**Verification dates**
+
+Chain, network and source pages were reviewed on **9 October 2026**. DevHub pages were checked against the live service on **10 December 2026**. Source-backed does not mean deployment-tested. This site does not certify network availability, launch status, security guarantees or regulatory approval.
+
+</Warning>
+
+## Deploy something first
+
+The fastest way to see Autheo work is DevHub at [dev.autheo.com](https://dev.autheo.com) (backup address: [couchflare.com](https://couchflare.com)). Sign in, point it at a Git repository and get a live address.
+
+1. [Create an API key](/how-to/create-an-api-key), or skip this and use the dashboard.
+2. [Deploy a project](/how-to/deploy-a-project).
+3. [Connect a custom domain](/how-to/connect-a-custom-domain) when you want your own address.
+
+[Build with DevHub](/platform/build) shows each step with screenshots.
+
+## Start with the platform map
+
+Autheo is a layered platform. The **Autheo L1** chain sits underneath, the **Layer 0 mesh** runs workloads, and DevHub deploys to it ([The Autheo stack](/platform/stack), [Layer 0 mesh](/platform/l0-mesh)). It has three surfaces priced and settled in THEO: **(1) DevHub**, the Autheo Labs IDE toolkit with full-stack SDKs, a workflow/DAG engine and the agentic OS; **(2) the Autheo app ecosystem**; and **(3) the compute and storage marketplace**. The [platform map](/platform/map) explains how they connect, the [developer journeys](/platform/journeys) give a path per role, and the [roadmap](/platform/roadmap) records what is live, source-backed or planned as of 12 October 2026.
+
+| Surface | Read |
+| --- | --- |
+| 1 · Build | [Build with DevHub](/platform/build), [How-to guides](/how-to/overview), [DevHub overview](/devhub/overview), [API and CLI](/devhub/api), [MCP server](/mcp/overview) |
+| 2 · Ship | [App ecosystem](/platform/app-ecosystem) |
+| 3 · Run | [Compute and storage marketplace](/platform/compute-marketplace), [Developer usage](/platform/developer-usage) |
+| Settle | [THEO economy](/platform/theo-economy), [L1 testnet and mainnet](/platform/l1-networks) |
+
+## Choose your path
+
+- **Want to deploy a site?** [Build with DevHub](/platform/build), then the [how-to guides](/how-to/overview).
+- **New to Autheo?** Start with [the orientation](/platform/orientation) and [architecture](/concepts/architecture).
+- **Application developer?** Read [integration preparation](/guides/integration), then the [source-backed API reference](/reference/api).
+- **Node operator?** Follow [node preparation](/guides/node-operator) and [network reference](/reference/networks).
+- **Looking for mesh, DevHub, or marketplace instructions?** Read the [ecosystem map](/concepts/ecosystem), then [Mesh](/components/mesh), [DevHub](/components/devhub), [Marketplace](/components/marketplace) or [Freddie](/components/freddie). The Marketplace is coming soon and Freddie is design; neither is interchangeable with the implemented chain.
+
+## Understand the whole workflow
+
+Start with [who does what](/concepts/ecosystem), follow [control, data and accounting flows](/concepts/data-flows), then prepare an [application brief](/guides/application-lifecycle) or [provider review](/guides/provider-design). Intended capabilities are explained without presenting planning examples as shipped commands.
+
+## What is verified here?
+
+The public chain repository contains Cosmos SDK, CometBFT and Ethermint/EVM application code. The official network repository publishes a mainnet configuration. [Evidence and limits](/reference/sources) name the exact revisions. The 9 October review ran no live transaction, validator operation or RPC test. Later dated probes, including the 10 December 2026 results, are on [What is live](/reference/live-status).
+
+Use the [status matrix](/reference/status) whenever a capability claim affects your implementation.
