@@ -1,23 +1,22 @@
 ---
 title: "SDKs overview"
 description: "Overview of the Autheo Chain SDKs: available packages, use cases, and where to start."
-keywords: ["sdk", "go", "typescript", "python", "client library", "overview"]
+keywords: ["sdk", "typescript", "python", "client library", "ethers.js", "viem", "overview"]
 hidden: true
 ---
 
-Autheo provides official SDKs to make it easier to build applications that interact with the chain. SDKs handle low-level concerns like connection management, request retries, error handling, and data serialization.
+Autheo does not currently publish an official SDK. Because Autheo Chain is EVM-compatible, standard Ethereum libraries and the public APIs below cover most use cases today.
 
-## Available SDKs
+## SDK status
 
-| Language | Package | Status | Docs |
-|---|---|---|---|
-| Go | `autheo-go-sdk` | Available | [Go SDK](/sdks/go/overview) |
-| TypeScript | Coming soon | Planned | — |
-| Python | Coming soon | Planned | — |
+| Language | Status |
+|---|---|
+| TypeScript | Planned |
+| Python | Planned |
 
-## Which SDK to use
+## Which option to use
 
-**Go SDK** — Best for server-side applications, backend services, data pipelines, and infrastructure tooling that runs in a Go environment.
+**EVM libraries** — ethers.js, viem, web3.js, Hardhat, and Foundry all work with Autheo Chain without changes. See the examples below.
 
 **Direct JSON-RPC** — For any EVM-compatible language or framework, you can use the JSON-RPC API directly (compatible with ethers.js, web3.js, viem, and any standard Ethereum client library). See the [JSON-RPC docs](/apis/json-rpc/overview).
 
@@ -45,8 +44,8 @@ const web3 = new Web3("https://rpc1.autheo.com");
 ## Next steps
 
 <CardGroup cols={2}>
-  <Card title="Go SDK" href="/sdks/go/overview" icon="golang">
-    Server-side Go SDK for Autheo Chain
+  <Card title="Deploy a smart contract" href="/developers/tutorials/deploy-smart-contract" icon="rocket">
+    Deploy Solidity contracts with standard EVM tools
   </Card>
   <Card title="JSON-RPC API" href="/apis/json-rpc/overview" icon="code">
     Direct JSON-RPC access for any language

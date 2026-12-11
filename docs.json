@@ -296,27 +296,7 @@
       {
         "group": "SDKs",
         "pages": [
-          "sdks/overview",
-          {
-            "group": "Go",
-            "expanded": false,
-            "pages": [
-              "sdks/go/overview",
-              "sdks/go/install",
-              "sdks/go/quickstart",
-              "sdks/go/methods",
-              "sdks/go/reference",
-              {
-                "group": "Examples",
-                "expanded": false,
-                "pages": [
-                  "sdks/go/examples/contract-interaction",
-                  "sdks/go/examples/query-balance",
-                  "sdks/go/examples/send-transaction"
-                ]
-              }
-            ]
-          }
+          "sdks/overview"
         ]
       },
       {
@@ -385,6 +365,11 @@
     {
       "source": "/tokenomics/token-allocations-emissions",
       "destination": "/token/allocations-and-emissions",
+      "permanent": true
+    },
+    {
+      "source": "/sdks/go/:slug*",
+      "destination": "/sdks/overview",
       "permanent": true
     }
   ]
